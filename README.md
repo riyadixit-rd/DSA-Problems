@@ -191,6 +191,7 @@ Key Focus Areas:
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/riyadixit-rd/DSA-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -703,6 +704,7 @@ Key Focus Areas:
 | [0399-evaluate-division](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/riyadixit-rd/DSA-Problems/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -729,6 +731,7 @@ Key Focus Areas:
 | [0301-remove-invalid-parentheses](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/1096-brace-expansion-ii) |
@@ -822,6 +825,7 @@ Key Focus Areas:
 | [0067-add-binary](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0693-binary-number-with-alternating-bits) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/riyadixit-rd/DSA-Problems/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/riyadixit-rd/DSA-Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
