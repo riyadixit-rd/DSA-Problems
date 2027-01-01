@@ -667,6 +667,7 @@ Key Focus Areas:
 | [0004-median-of-two-sorted-arrays](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/riyadixit-rd/DSA-Problems/tree/master/1004-max-consecutive-ones-iii) |
@@ -1162,6 +1163,7 @@ Key Focus Areas:
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/riyadixit-rd/DSA-Problems/tree/master/0374-guess-number-higher-or-lower) |
 ## Nim Game
 |  |
